@@ -1,0 +1,16 @@
+{
+    "address": {
+        "street": "123 Main St",
+        "zip": "10001"
+    },
+    "age": 30,
+    "city": "New York",
+    "hasCar": true,
+    "hasPet": false,
+    "hobbies": [
+        "reading",
+        "traveling",
+        "swimming"
+    ],
+    "name": "John"
+}

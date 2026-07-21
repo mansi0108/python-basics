@@ -1,0 +1,4 @@
+2026-07-13 15:52:29,476 - __main__ - ERROR - this is an error message
+2026-07-13 15:52:29,477 - __main__ - CRITICAL - this is a critical message
+2026-07-13 15:59:24,711 - __main__ - ERROR - this is an error message
+2026-07-13 16:01:40,945 - __main__ - ERROR - this is an error message
