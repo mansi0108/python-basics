@@ -14,10 +14,10 @@ def start_end_decorator(func):
 
 
 # @start_end_decorator
-def add5(x):
-    return x*5
+# def add5(x):
+#     return x*5
 
-add5(2)
+# add5(2)
 
 # def repeat(num_times):
 
